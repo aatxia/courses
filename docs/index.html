@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deffy tail</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-90 text-gray-900">
+    <header class="flex justify-between items-center px-8 py-4 shadow-sm bg-[#EDEEE7]">
+        
+        <div class="flex items-center gap-3">
+            <img src="deffy.png" alt="Лого" class="w-20 h-25 bg-gray-200 rounded-full object-cover">
+            
+            <span class="text-4xl font-['Knewave'] tracking-wider text-gray-800">
+                Deffy Tail
+            </span>
+        </div>
+    
+        <nav class="flex gap-6 font-medium text-gray-500">
+            <a href="#" class="hover:text-black transition-colors">Каталог</a>
+            <a href="#" class="hover:text-black transition-colors">Про нас</a>
+        </nav>
+        
+    </header>
+
+    <main>
+        <main>
+        
+            <section class="relative h-[600px] flex items-center justify-center ">
+                
+                <img 
+                    src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=1000&auto=format&fit=crop" 
+                    alt="Собака в одязі"
+                    class="absolute inset-0 w-full h-full object-cover brightness-50">
+                
+                <div class="relative z-10 flex flex-col items-center text-center px-4">
+                    
+                    <h1 class="text-6xl md:text-8xl text-white font-['Knewave'] tracking-widest mb-4">
+                        Наш стиль!
+                    </h1>
+                    
+                    <p class="text-lg md:text-xl text-gray-200 max-w-2xl mb-8 font-medium">
+                        Ексклюзивна колекція комфортного та теплого одягу для вашого найкращого друга
+                    </p>
+                    
+                    <button class="bg-[#EDEEE7] text-gray-900 px-10 py-4 font-bold uppercase tracking-widest hover:bg-white transition-all hover:scale-105 shadow-xl">
+                        Колекція
+                    </button>
+                    
+                </div>
+                
+            </section>
+    
+            <section id="catalog" class="max-w-7xl mx-auto px-8 py-24">
+            
+                <div class="flex justify-between items-end mb-12 border-b border-gray-200 pb-4">
+                    <h2 class="text-4xl font-['Knewave'] text-gray-800 tracking-wide">Новинки</h2>
+                    <a href="#" class="text-gray-500 hover:text-black font-medium transition-colors mb-1">Всі товари &rarr;</a>
+                </div>
+    
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
+                    
+                    <article class="group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-[#EDEEE7] rounded-2xl mb-4">
+                            <span class="absolute top-4 left-4 bg-white text-gray-900 text-xs font-black px-3 py-1 rounded-full uppercase tracking-widest z-10 shadow-sm">NEW</span>
+                            <img src="hoodie.jpg" alt="Худі" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Худі "Dog"</h3>
+                                <p class="text-sm text-gray-500 font-medium">Синій</p>
+                            </div>
+                            <p class="text-lg font-black text-gray-900 bg-[#EDEEE7] px-3 py-1 rounded-lg">850 ₴</p>
+                        </div>
+                    </article>
+    
+                    <article class="group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-[#EDEEE7] rounded-2xl mb-4">
+                            <img src="sweater.webp" alt="Светр" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Светр "Cozy Walk"</h3>
+                                <p class="text-sm text-gray-500 font-medium">Сірий</p>
+                            </div>
+                            <p class="text-lg font-black text-gray-900 bg-[#EDEEE7] px-3 py-1 rounded-lg">950 ₴</p>
+                        </div>
+                    </article>
+    
+                    <article class="group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-[#EDEEE7] rounded-2xl mb-4">
+                            <img src="coat.webp" alt="Куртка" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h3 class="text-lg font-bold text-gray-900 mb-1">Куртка "Winter Paws"</h3>
+                                <p class="text-sm text-gray-500 font-medium">Чорний-помаранчевий</p>
+                            </div>
+                            <p class="text-lg font-black text-gray-900 bg-[#EDEEE7] px-3 py-1 rounded-lg">1200 ₴</p>
+                        </div>
+                    </article>
+    
+                </div>
+            </section>
+    </main>
+    <footer class="bg-gray-900 text-gray-400 py-12 mt-20">
+        <div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            
+            <div class="flex items-center gap-3">
+                <span class="text-3xl font-['Knewave'] tracking-wider text-white">
+                    Deffy Tail
+                </span>
+            </div>
+
+            <p class="text-sm">
+                &copy; 2026 deffy tail. 
+            </p>
+            
+        </div>
+    </footer>
+</body>
+</html>
