@@ -30,10 +30,16 @@ console.log('#14. JavaScript homework example file');
 
 async function getData(segment) {
   try {
-    // const response = await fetch(...)
-    // code here
+    const response = await fetch(`https://jsonplaceholder.typicode.com${segment}`);
+    if (!response.ok){
+      return response.status;
+    }
+    const data = await response.json();
+    console.log(data);
+    return data;
   } catch (error) {
-    // code here
+    console.error(error.message);
+    return error.message;
   }
 }
 
@@ -65,10 +71,19 @@ async function getData(segment) {
 
 async function postData(segment, data) {
   try {
-    // const response = await fetch(...)
-    // code here
+    const response = await fetch(`https://jsonplaceholder.typicode.com${segment}`, { method: 'POST',
+      headers: {'Content-Type': 'application/json'}, 
+      body: JSON.stringify(data)
+    });
+    if (!response.ok) {
+        console.error(error.status);
+    }
+    const res = await response.json();
+    console.log('Result: ', res);
+    return res;
   } catch (error) {
-    // code here
+    console.error(error.message);
+    return error.message;
   }
 }
 
@@ -100,10 +115,20 @@ async function postData(segment, data) {
 
 async function putData(id, data) {
   try {
-    // const response = await fetch(...)
-    // code here
+    const response = await fetch(`https://jsonplaceholder.typicode.com/posts/${id}`, {
+      method: 'PUT', 
+      headers : {'Content-Type': 'application/json'},
+      body: JSON.stringify(data)
+    });
+    if (!response.ok) {
+      return "Error update";
+    } 
+    const res = await response.json();
+    console.log(res);
+    return res;
   } catch (error) {
-    // code here
+    console.error(error.message);
+    return error.message;
   }
 }
 
@@ -135,10 +160,20 @@ async function putData(id, data) {
 
 async function patchData(id, data) {
   try {
-    // const response = await fetch(...)
-    // code here
+    const response = await fetch(`https://jsonplaceholder.typicode.com/posts/${id}`,{
+      method: 'PATCH', 
+      headers : {'Content-Type': 'application/json'},
+      body: JSON.stringify(data)
+    });
+    if (!response.ok) {
+      return "Error update";
+    } 
+    const res = await response.json();
+    console.log(res);
+    return res;
   } catch (error) {
-    // code here
+    console.error(error.message);
+    return error.message;
   }
 }
 
@@ -172,10 +207,19 @@ async function patchData(id, data) {
 
 async function deleteData(id) {
   try {
-    // const response = await fetch(...)
-    // code here
+    const response = await fetch(`https://jsonplaceholder.typicode.com/posts/${id}`,{
+      method: 'DELETE'});
+      if (response.ok) {
+        console.log(`Post with id ${id} has been successfully deleted.`);
+        return true;
+      } else {
+        const errorMsg = `Failed to delete post with id ${id}. Status: ${response.status}`;
+        console.error(errorMsg);
+        return response.status;
+      }  
   } catch (error) {
-    // code here
+    console.error(error.message);
+    return error.message;
   }
 }
 
